@@ -1,0 +1,113 @@
+.article-card {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.article-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.article-card.enhanced {
+  border: 2px solid var(--secondary-color);
+}
+
+.enhanced-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: linear-gradient(135deg, var(--secondary-color) 0%, #d946ef 100%);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  z-index: 10;
+}
+
+.article-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.article-title {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.article-date {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.article-description {
+  padding: 1.5rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  flex: 1;
+  font-size: 0.95rem;
+}
+
+.article-meta {
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+}
+
+.article-footer {
+  padding: 1.5rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.read-more {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.read-more:hover {
+  opacity: 0.9;
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .article-card {
+    border-radius: 8px;
+  }
+
+  .article-title {
+    font-size: 1.1rem;
+  }
+
+  .enhanced-badge {
+    top: 0.75rem;
+    right: 0.75rem;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+  }
+}

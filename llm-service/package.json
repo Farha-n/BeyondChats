@@ -1,0 +1,22 @@
+{
+  "name": "beyondchats-llm-service",
+  "version": "1.0.0",
+  "description": "LLM-based article enhancement service",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.3.1",
+    "google-serp": "^1.0.0",
+    "google-search-results": "^2.0.0",
+    "serpapi": "^2.1.3"
+  }
+}

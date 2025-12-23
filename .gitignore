@@ -1,0 +1,33 @@
+# Environment files
+.env
+.env.local
+
+# Laravel
+/backend/vendor/
+/backend/.env
+/backend/storage/
+/backend/bootstrap/cache/
+/backend/node_modules/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.env.local
+
+# React
+/frontend/build/
+/frontend/dist/
+/frontend/node_modules/
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

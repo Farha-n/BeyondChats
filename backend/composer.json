@@ -1,0 +1,16 @@
+{
+  "name": "beyondchats/article-api",
+  "description": "BeyondChats Article Management API",
+  "type": "project",
+  "require": {
+    "php": "^8.1",
+    "laravel/framework": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Database\\Factories\\": "database/factories/",
+      "Database\\Seeders\\": "database/seeders/"
+    }
+  }
+}
