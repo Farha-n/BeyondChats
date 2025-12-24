@@ -1,79 +1,171 @@
 .article-card {
-  background-color: var(--card-bg);
-  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(15, 20, 25, 0.95) 0%, rgba(21, 27, 35, 0.9) 100%);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
   overflow: hidden;
-  box-shadow: var(--shadow);
-  transition: all 0.3s ease;
+  box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   cursor: pointer;
   display: flex;
   flex-direction: column;
   position: relative;
 }
 
+.article-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
 .article-card:hover {
-  transform: translateY(-8px);
-  box-shadow: var(--shadow-lg);
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: var(--shadow-lg), var(--glow-primary), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  border-color: var(--border-accent);
+}
+
+.article-card:hover::before {
+  opacity: 1;
 }
 
 .article-card.enhanced {
-  border: 2px solid var(--secondary-color);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  box-shadow: var(--shadow), var(--glow-secondary);
+}
+
+.article-card.enhanced:hover {
+  border-color: var(--secondary-color);
+  box-shadow: var(--shadow-lg), 0 0 40px rgba(34, 211, 238, 0.4);
 }
 
 .enhanced-badge {
   position: absolute;
   top: 1rem;
   right: 1rem;
-  background: linear-gradient(135deg, var(--secondary-color) 0%, #d946ef 100%);
+  background: linear-gradient(135deg, var(--secondary-color) 0%, var(--accent-purple) 50%, var(--accent-pink) 100%);
   color: white;
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
+  padding: 0.6rem 1.2rem;
+  border-radius: 24px;
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 700;
   z-index: 10;
+  box-shadow: var(--glow-secondary), 0 4px 12px rgba(34, 211, 238, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  animation: badgePulse 3s ease-in-out infinite;
+}
+
+@keyframes badgePulse {
+  0%, 100% { box-shadow: var(--glow-secondary), 0 4px 12px rgba(34, 211, 238, 0.3); }
+  50% { box-shadow: 0 0 30px rgba(34, 211, 238, 0.6), 0 4px 12px rgba(34, 211, 238, 0.5); }
 }
 
 .article-header {
-  padding: 1.5rem;
+  padding: 1.75rem;
   border-bottom: 1px solid var(--border-color);
+  background: rgba(99, 102, 241, 0.02);
 }
 
 .article-title {
-  font-size: 1.3rem;
-  margin-bottom: 0.5rem;
+  font-size: 1.35rem;
+  margin-bottom: 0.75rem;
   color: var(--text-primary);
-  line-height: 1.5;
-  font-weight: 600;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  transition: color 0.3s ease;
+}
+
+.article-card:hover .article-title {
+  color: var(--primary-hover);
 }
 
 .article-date {
-  color: var(--text-secondary);
-  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.article-date::before {
+  content: '📅';
 }
 
 .article-description {
-  padding: 1.5rem;
+  padding: 1.75rem;
   color: var(--text-secondary);
-  line-height: 1.6;
+  line-height: 1.7;
   flex: 1;
-  font-size: 0.95rem;
+  font-size: 0.98rem;
+}
+
+.article-link {
+  padding: 0 1.75rem 1.25rem;
+}
+
+.article-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--primary-hover);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(34, 211, 238, 0.08) 100%);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.article-link a::before {
+  content: '🔗';
+  font-size: 1.1rem;
+}
+
+.article-link a:hover {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(34, 211, 238, 0.15) 100%);
+  color: var(--secondary-hover);
+  transform: translateX(4px);
+  border-color: var(--primary-color);
+  box-shadow: var(--glow-primary);
 }
 
 .article-meta {
-  padding: 0 1.5rem;
+  padding: 0 1.75rem;
   display: flex;
   align-items: center;
   gap: 1rem;
-  color: var(--text-secondary);
+  color: var(--text-muted);
   font-size: 0.85rem;
+  font-weight: 500;
 }
 
 .author {
   display: flex;
   align-items: center;
+  gap: 0.5rem;
+}
+
+.author::before {
+  content: '👤';
+  font-size: 1rem;
 }
 
 .article-footer {
-  padding: 1.5rem;
+  padding: 1.5rem 1.75rem;
+  border-top: 1px solid var(--border-color);
+  background: rgba(99, 102, 241, 0.02);
+  margin-top: auto;
+
   border-top: 1px solid var(--border-color);
 }
 

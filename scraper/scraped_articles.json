@@ -1,42 +1,83 @@
 [
   {
-    "title": "How AI is Transforming Customer Support",
-    "link": "https://beyondchats.com/blog/ai-customer-support",
-    "date": "2024-08-15",
-    "description": "Explore how artificial intelligence is revolutionizing the way businesses interact with their customers through intelligent chatbots and automated support systems.",
-    "content": "Customer support has always been a critical component of successful business operations. With the advent of artificial intelligence, companies are now able to provide support at scale that was previously impossible.\n\nAI-powered chatbots can handle multiple conversations simultaneously, provide instant responses to common queries, and escalate complex issues to human agents seamlessly. This not only improves customer satisfaction but also significantly reduces operational costs.\n\nMany forward-thinking companies are already seeing the benefits of AI-driven support systems, with customer satisfaction scores improving by up to 40% after implementation. The future of customer support is undoubtedly AI-enhanced.",
-    "scraped_at": "2025-12-23T10:00:00"
+    "title": "Choosing the right AI chatbot : A Guide",
+    "content": "Content not found",
+    "description": "If you’ve been looking for a chatbot lately, you’ve probably felt one thing - \"confusion.\"",
+    "link": "https://beyondchats.com/blogs/choosing-the-right-ai-chatbot-a-guide/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:22.463890"
   },
   {
-    "title": "The Future of Chatbots in Business",
-    "link": "https://beyondchats.com/blog/future-chatbots",
-    "date": "2024-07-22",
-    "description": "Discover how chatbots are evolving and what the future holds for business automation.",
-    "content": "Chatbots have come a long way from simple rule-based systems. Today's conversational AI powered by large language models can understand context, sentiment, and user intent with remarkable accuracy.\n\nThe evolution of chatbot technology is enabling businesses to automate increasingly complex customer interactions. From sales inquiries to support tickets, chatbots are handling more tasks with greater sophistication.\n\nAs we look to the future, we can expect chatbots to become even more integrated with business operations, offering personalized experiences and predictive support capabilities.",
-    "scraped_at": "2025-12-23T10:00:00"
+    "title": "Google Ads: Are you wasting your money on clicks?",
+    "content": "Marketing spends need to be better managed!!!",
+    "description": "Google Ads will gladly keep taking your money — and keep you convinced that YOU are winning. Even when you are not getting any real conversions.",
+    "link": "https://beyondchats.com/blogs/google-ads-are-you-wasting-your-money-on-clicks/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:23.629234"
   },
   {
-    "title": "Implementing LLMs for Content Generation",
-    "link": "https://beyondchats.com/blog/llm-content-generation",
-    "date": "2024-06-10",
-    "description": "Learn how to leverage large language models for automated and intelligent content creation.",
-    "content": "Large language models have opened up new possibilities for content creators and marketers. These models can generate high-quality content, maintain consistency in tone and style, and even adapt to different target audiences.\n\nWhen implemented thoughtfully, LLMs can significantly reduce the time spent on content creation while maintaining quality standards. They can assist in brainstorming, drafting, editing, and optimizing content for different platforms.\n\nHowever, it's crucial to have human oversight in the process to ensure accuracy, brand alignment, and ethical standards.",
-    "scraped_at": "2025-12-23T10:00:00"
+    "title": "Should you trust AI in healthcare?",
+    "content": "“AI in healthcare should assist, not replace.” Well Said",
+    "description": "Still, Should I trust AI? That’s complicated.",
+    "link": "https://beyondchats.com/blogs/should-you-trust-ai-in-healthcare/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:24.982998"
   },
   {
-    "title": "Best Practices for Building Conversational AI",
-    "link": "https://beyondchats.com/blog/conversational-ai-practices",
-    "date": "2024-05-18",
-    "description": "Explore the essential practices for developing effective conversational AI systems.",
-    "content": "Building effective conversational AI requires a multifaceted approach that combines technical expertise with deep understanding of user needs and expectations.\n\nKey practices include: maintaining conversation context, implementing proper error handling, providing graceful fallbacks, and continuous training on real user interactions. Additionally, it's important to design conversations that feel natural and intuitive.\n\nSuccessful conversational AI systems are those that prioritize user experience while maintaining the ability to accomplish business objectives.",
-    "scraped_at": "2025-12-23T10:00:00"
+    "title": "Why we are building yet another AI Chatbot",
+    "content": "Nice Blog",
+    "description": "You can’t scroll through LinkedIn & Twitter without someone selling you their GPT-powered AI chatbot. Why did we still decide to build another one?",
+    "link": "https://beyondchats.com/blogs/why-we-are-building-yet-another-ai-chatbot/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:26.172246"
   },
   {
-    "title": "Integrating APIs with Modern Web Applications",
-    "link": "https://beyondchats.com/blog/api-integration",
-    "date": "2024-04-05",
-    "description": "A comprehensive guide to integrating third-party APIs into your web applications.",
-    "content": "Modern web applications rarely exist in isolation. Most rely on various third-party services and APIs to provide enhanced functionality and user experiences.\n\nSuccessful API integration requires careful planning, including proper authentication management, error handling, rate limiting, and data validation. It's also important to consider performance implications and caching strategies.\n\nWhen done correctly, API integration can significantly enhance your application's capabilities without requiring substantial development overhead.",
-    "scraped_at": "2025-12-23T10:00:00"
+    "title": "Will AI Understand the Complexities of Patient Care?",
+    "content": "Very well written. But I feel it’s only a matter of time when AI starts understanding patient nuances much better. Doctors are already super tired and many times, also biased. AI might become better than avg doctors at patient care. But I agree that AI is not there yet.",
+    "description": "Because patient care isn’t just about test results or treatment protocols. It’s about listening, noticing what’s unsaid, understanding context, and building",
+    "link": "https://beyondchats.com/blogs/will-ai-understand-the-complexities-of-patient-care/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:27.349723"
+  },
+  {
+    "title": "Your website needs a receptionist",
+    "content": "So true! Not having an interactive element like chatbot on a website significantly reduces traffic retention.",
+    "description": "Stop treating your website like a brochure! People don’t want to fill forms and wait. They want answers. Now! Explore your options through this article.",
+    "link": "https://beyondchats.com/blogs/your-website-needs-a-receptionist/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:28.614768"
+  },
+  {
+    "title": "What If AI Recommends the Wrong Medicine – Who’s Responsible?",
+    "content": "Content not found",
+    "description": "It’s a fair question. Because healthcare isn’t like choosing a movie on Netflix. If a streaming app suggests a bad movie, the worst that happens is you waste",
+    "link": "https://beyondchats.com/blogs/what-if-ai-recommends-the-wrong-medicine-whos-to-blame-2/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:30.041862"
+  },
+  {
+    "title": "What If AI Recommends the Wrong Medicine – Who’s to Blame?",
+    "content": "Content not found",
+    "description": "It’s a fair question. Because healthcare isn’t like choosing a movie on Netflix. If a streaming app suggests a bad movie, the worst that happens is you waste",
+    "link": "https://beyondchats.com/blogs/what-if-ai-recommends-the-wrong-medicine-whos-to-blame/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:32.195607"
+  },
+  {
+    "title": "AI in Healthcare: Hype or Reality?",
+    "content": "Explainable AI is definitely the way forward. At its current state, it should be seen more as an Assistive Intelligence rather than Artificial Intelligence.",
+    "description": "Doctors and hospitals are slowly adopting AI in healthcare, but many still have doubts and concerns about how it will work. AI has already helped in many",
+    "link": "https://beyondchats.com/blogs/ai-in-healthcare-hype-or-reality/",
+    "author": "BeyondChats",
+    "created_at": "",
+    "scraped_at": "2025-12-25T01:58:33.370053"
   }
 ]
